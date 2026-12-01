@@ -1,0 +1,5 @@
+# too large files in outputs
+/outputs
+
+# avoid .pdf
+*.pdf
