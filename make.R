@@ -66,3 +66,8 @@ source(here::here("analyses", "download-data.R"))
 
 ## add dir or files unwanted for push
 utils::file.edit(here::here(".gitignore"))
+
+
+
+test <- 5
+test
